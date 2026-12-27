@@ -4,16 +4,25 @@ The call is made up. The answers show what the skills give you.
 
 ## The transcript
 
-> Seller: So how do you do it today?
-> Anna: Honestly, three people copy numbers into Excel every Monday. It takes the whole day.
-> Seller: And if nothing changes?
-> Anna: Then we miss the audit in March again.
-> Erik: We should look at the price.
-> Seller: I can send something.
-> Anna: Send it to me. Erik decides on anything over 200,000 kronor.
-> Erik: We are also talking to another supplier.
-> Seller: Great, let's talk soon.
-> Anna: Sure.
+> **Seller:** So how do you do it today?
+>
+> **Anna:** Honestly, three people copy numbers into Excel every Monday. It takes the whole day.
+>
+> **Seller:** And if nothing changes?
+>
+> **Anna:** Then we miss the audit in March again.
+>
+> **Erik:** We should look at the price.
+>
+> **Seller:** I can send something.
+>
+> **Anna:** Send it to me. Erik decides on anything over 200,000 kronor.
+>
+> **Erik:** We are also talking to another supplier.
+>
+> **Seller:** Great, let's talk soon.
+>
+> **Anna:** Sure.
 
 ## "Turn this transcript into notes"
 
