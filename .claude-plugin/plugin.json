@@ -1,0 +1,10 @@
+{
+  "name": "sales-skills",
+  "description": "Six skills for people who sell to companies: company brief, meeting prep, first email, follow-up email, call notes and deal check. No account needed. Nothing is sent.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Smidya",
+    "url": "https://smidya.com"
+  },
+  "license": "MIT"
+}

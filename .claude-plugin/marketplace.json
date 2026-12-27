@@ -1,0 +1,14 @@
+{
+  "name": "smidya-skills",
+  "owner": {
+    "name": "Smidya"
+  },
+  "plugins": [
+    {
+      "name": "sales-skills",
+      "source": "./",
+      "description": "Six skills for people who sell to companies. No account needed. Nothing is sent."
+    }
+  ],
+  "description": "Smidya's free skills for people who sell to companies."
+}
